@@ -1,10 +1,16 @@
 # Automatisch generiert von fetch_news_calendar.py - NICHT manuell editieren
-# Generiert: 2026-11-29 12:50 UTC
+# Generiert: 2026-11-30 14:46 UTC
 # Format: YYYY-MM-DD HH:MM|CCY|IMPACT|Event-Name (Zeit in GMT/UTC)
 # Quellen: forex-factory, mql5 | Fenster: 10 Tage | nur kuenftige Events
-# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 13 Rohdatensaetzen). Aussortiert: Waehrung 13, Impact 0, Datumsformat 0, vergangen 0.
+# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 17 Rohdatensaetzen). Aussortiert: Waehrung 17, Impact 0, Datumsformat 0, vergangen 0.
+2026-11-30 16:30|EUR|HIGH|ECB President Lagarde Speaks
+2026-11-30 18:30|EUR|HIGH|ECB President Lagarde Speaks
 2026-12-01 01:30|JPY|HIGH|Unemployment Rate
 2026-12-01 17:00|USD|HIGH|JOLTS Job Openings
+2026-12-02 10:40|EUR|HIGH|ECB President Lagarde Speaks
+2026-12-02 12:00|EUR|HIGH|Unemployment Rate
+2026-12-03 11:00|EUR|HIGH|ECB President Lagarde Speaks
 2026-12-03 12:00|EUR|HIGH|PPI m/m
 2026-12-04 15:30|USD|HIGH|Average Hourly Earnings m/m
 2026-12-04 15:30|USD|HIGH|Unemployment Rate
+2026-12-04 15:30|USD|HIGH|Non-Farm Employment Change
