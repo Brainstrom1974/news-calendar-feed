@@ -1,15 +1,8 @@
 # Automatisch generiert von fetch_news_calendar.py - NICHT manuell editieren
-# Generiert: 2026-12-09 17:32 UTC
+# Generiert: 2026-12-10 19:06 UTC
 # Format: YYYY-MM-DD HH:MM|CCY|IMPACT|Event-Name (Zeit in GMT/UTC)
 # Quellen: forex-factory, mql5 | Fenster: 10 Tage | nur kuenftige Events
-# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 16 Rohdatensaetzen). Aussortiert: Waehrung 16, Impact 0, Datumsformat 0, vergangen 0.
-2026-12-09 21:00|USD|HIGH|Federal Funds Rate
-2026-12-09 21:30|USD|HIGH|FOMC Press Conference
-2026-12-10 01:50|JPY|HIGH|PPI y/y
-2026-12-10 15:30|USD|HIGH|Core CPI m/m
-2026-12-10 15:30|USD|HIGH|Core CPI y/y
-2026-12-10 15:30|USD|HIGH|CPI m/m
-2026-12-10 15:30|USD|HIGH|CPI y/y
+# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 14 Rohdatensaetzen). Aussortiert: Waehrung 14, Impact 0, Datumsformat 0, vergangen 0.
 2026-12-11 09:00|GBP|HIGH|GDP m/m
 2026-12-15 09:00|GBP|HIGH|Average Earnings Index 3m/y
 2026-12-15 15:30|USD|HIGH|Core PPI m/m
