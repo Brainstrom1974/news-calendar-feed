@@ -1,5 +1,5 @@
 # Automatisch generiert von fetch_news_calendar.py - NICHT manuell editieren
-# Generiert: 2026-12-11 20:20 UTC
+# Generiert: 2026-12-12 19:10 UTC
 # Format: YYYY-MM-DD HH:MM|CCY|IMPACT|Event-Name (Zeit in GMT/UTC)
 # Quellen: forex-factory, mql5 | Fenster: 10 Tage | nur kuenftige Events
 # WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 14 Rohdatensaetzen). Aussortiert: Waehrung 14, Impact 0, Datumsformat 0, vergangen 0.
