@@ -1,9 +1,8 @@
 # Automatisch generiert von fetch_news_calendar.py - NICHT manuell editieren
-# Generiert: 2026-12-16 14:59 UTC
+# Generiert: 2026-12-17 10:42 UTC
 # Format: YYYY-MM-DD HH:MM|CCY|IMPACT|Event-Name (Zeit in GMT/UTC)
 # Quellen: forex-factory, mql5 | Fenster: 10 Tage | nur kuenftige Events
-# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 47 Rohdatensaetzen). Aussortiert: Waehrung 47, Impact 0, Datumsformat 0, vergangen 0.
-2026-12-17 00:00|JPY|HIGH|BOJ Policy Rate
+# WARNUNG: Quelle 'mql5' lieferte 0 kuenftige High-Impact-Events fuer ['CNH', 'CNY', 'HKD'] (von 22 Rohdatensaetzen). Aussortiert: Waehrung 22, Impact 0, Datumsformat 0, vergangen 0.
 2026-12-17 14:00|GBP|HIGH|Official Bank Rate
 2026-12-17 15:15|EUR|HIGH|Main Refinancing Rate
 2026-12-18 00:00|JPY|HIGH|BOJ Press Conference
